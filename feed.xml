@@ -7,7 +7,35 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:56:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:26:31 GMT</lastBuildDate>
+  <item>
+  <title>Rikuzentakata, la ville reconstruite sur les sables de Hirota</title>
+  <link>https://lechat45.github.io/Acolyte/?a=rikuzentakata</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=rikuzentakata</guid>
+  <pubDate>Sat, 05 Dec 2026 13:40:59 GMT</pubDate>
+  <description>Reportage au cœur de Rikuzentakata, ville portuaire de la préfecture d&apos;Iwate ravagée par le tsunami de 2011. Entre murs de béton géants et mémoire vivante, voyage dans une géographie de la reconstruction.</description>
+</item>
+  <item>
+  <title>L&apos;étendue blanche de l&apos;Altiplano bolivien</title>
+  <link>https://lechat45.github.io/Acolyte/?a=salar-de-uyuni</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=salar-de-uyuni</guid>
+  <pubDate>Sat, 05 Dec 2026 12:41:00 GMT</pubDate>
+  <description>Explorez l&apos;histoire géologique, les légendes andines et l&apos;atmosphère saisissante du Salar de Uyuni à travers le regard d&apos;un grand reporter.</description>
+</item>
+  <item>
+  <title>Les eaux de verre du Baïkal</title>
+  <link>https://lechat45.github.io/Acolyte/?a=baika</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=baika</guid>
+  <pubDate>Sat, 05 Dec 2026 08:40:56 GMT</pubDate>
+  <description>Entre steppes sibériennes et crêtes montagneuses, le lac Baïkal déploie ses immensités gelées ou azurées. Vingt-cinq millions d&apos;années d&apos;histoire géologique façonnent ce géant aquatique aux records vertigineux.</description>
+</item>
+  <item>
+  <title>Le labyrinthe liquide de l&apos;Okavango</title>
+  <link>https://lechat45.github.io/Acolyte/?a=okavango</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=okavango</guid>
+  <pubDate>Sat, 05 Dec 2026 06:40:59 GMT</pubDate>
+  <description>Exploration de l&apos;Okavango, delta intérieur d&apos;Afrique australe où la crue annuelle inverse le cycle des saisons et nourrit un sanctuaire faunistique.</description>
+</item>
   <item>
   <title>Samarcande, cité d&apos;argile et de turquoise</title>
   <link>https://lechat45.github.io/Acolyte/?a=samarcande</link>
@@ -259,34 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=florence</guid>
   <pubDate>Wed, 02 Dec 2026 07:40:41 GMT</pubDate>
   <description>Loin des décors de carton-pâte, Florence se révèle à ceux qui arpentent ses dalles de grès et écoutent le murmure de ses fontaines cachées. Reportage au cœur d&apos;une cité façonnée par le commerce de la laine et le génie des bâtisseurs.</description>
-</item>
-  <item>
-  <title>L&apos;archipel des épices et des récifs coralliens</title>
-  <link>https://lechat45.github.io/Acolyte/?a=zanzibar</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=zanzibar</guid>
-  <pubDate>Wed, 02 Dec 2026 06:40:42 GMT</pubDate>
-  <description>Explorez l&apos;histoire géologique, l&apos;architecture swahilie et les secrets botaniques de Zanzibar à travers un grand reportage immersif dans l&apos;océan Indien.</description>
-</item>
-  <item>
-  <title>L&apos;Archipel des Piles et du Sel</title>
-  <link>https://lechat45.github.io/Acolyte/?a=venise</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=venise</guid>
-  <pubDate>Wed, 02 Dec 2026 05:40:41 GMT</pubDate>
-  <description>Exploration au long cours de Venise, entre fondations submergées, légendes oubliées et géographie mouvante loin des sentiers battus.</description>
-</item>
-  <item>
-  <title>Les cathédrales de marbre du General Carrera</title>
-  <link>https://lechat45.github.io/Acolyte/?a=patagonie</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=patagonie</guid>
-  <pubDate>Wed, 02 Dec 2026 04:40:41 GMT</pubDate>
-  <description>Exploration géologique et historique de la Patagonie chilienne et argentine, entre steppes arides, glaciers millénaires et sanctuaires de pierre sculptés par les eaux.</description>
-</item>
-  <item>
-  <title>Les Chemins de cendre et d&apos;os du Serengeti</title>
-  <link>https://lechat45.github.io/Acolyte/?a=serengeti</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=serengeti</guid>
-  <pubDate>Wed, 02 Dec 2026 03:40:38 GMT</pubDate>
-  <description>Immersion au cœur de l&apos;écosystème du Serengeti, entre plaines de tufs volcaniques et transhumance millénaire des gnous face aux lois implacables de la sécheresse.</description>
 </item>
   </channel>
 </rss>
