@@ -7,7 +7,35 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:26:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:16:10 GMT</lastBuildDate>
+  <item>
+  <title>La plaine aux quatre mille sanctuaires</title>
+  <link>https://lechat45.github.io/Acolyte/?a=bagan</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=bagan</guid>
+  <pubDate>Sat, 05 Dec 2026 22:40:56 GMT</pubDate>
+  <description>Entre poussière d&apos;acajou et brumes matinales, Bagan déploie ses stupas par milliers. Voyage au cœur d&apos;une cité royale où la géologie rencontre la foi.</description>
+</item>
+  <item>
+  <title>L&apos;empire sans visage de la vallée des dieux</title>
+  <link>https://lechat45.github.io/Acolyte/?a=teotihuacan</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=teotihuacan</guid>
+  <pubDate>Sat, 05 Dec 2026 21:40:58 GMT</pubDate>
+  <description>Explorez les vestiges monumentaux de Teotihuacan, depuis l&apos;asphalte blanc de l&apos;Allée des Morts jusqu&apos;aux secrets géologiques de ses pyramides. Un grand reportage au cœur de l&apos;urbanisme préhispanique le plus méthodique de la Mésoamérique.</description>
+</item>
+  <item>
+  <title>Varsovie, la reconstruction de brique et de verre</title>
+  <link>https://lechat45.github.io/Acolyte/?a=varsovie</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=varsovie</guid>
+  <pubDate>Sat, 05 Dec 2026 20:40:56 GMT</pubDate>
+  <description>Du Vieux Marché reconstruit pierre par pierre après les destructions de 1944 jusqu&apos;aux rives sauvages du fleuve, Varsovie superpose les époques avec une obstination farouche. Un reportage au cœur d&apos;une métropole en perpétuelle mutation.</description>
+</item>
+  <item>
+  <title>Lhassa sous les nuages de l&apos;Himalaya</title>
+  <link>https://lechat45.github.io/Acolyte/?a=lhassa</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=lhassa</guid>
+  <pubDate>Sat, 05 Dec 2026 19:41:00 GMT</pubDate>
+  <description>Voyage au cœur de la capitale tibétaine, entre le poids des siècles de pèlerinage, la géographie extrême de l&apos;Himalaya et les ruelles de terre battue du quartier historique de Barkhor.</description>
+</item>
   <item>
   <title>Rikuzentakata, la ville reconstruite sur les sables de Hirota</title>
   <link>https://lechat45.github.io/Acolyte/?a=rikuzentakata</link>
@@ -259,34 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=yellowstone</guid>
   <pubDate>Wed, 02 Dec 2026 14:40:43 GMT</pubDate>
   <description>Exploration au long cours de Yellowstone, entre immensités volcaniques, histoires de trappeurs et secrets géologiques méconnus.</description>
-</item>
-  <item>
-  <title>L&apos;empire du bois et de la brume salée</title>
-  <link>https://lechat45.github.io/Acolyte/?a=vancouver</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=vancouver</guid>
-  <pubDate>Wed, 02 Dec 2026 13:40:45 GMT</pubDate>
-  <description>Explorez la métropole canadienne à travers son histoire, sa géographie ciselée par les glaciers et ses contrastes architecturaux, loin des clichés.</description>
-</item>
-  <item>
-  <title>L&apos;anneau et la roche noire de Bora Bora</title>
-  <link>https://lechat45.github.io/Acolyte/?a=bora-bora</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=bora-bora</guid>
-  <pubDate>Wed, 02 Dec 2026 12:40:41 GMT</pubDate>
-  <description>Entre volcans effondrés, récifs coralliens et vestiges de la Seconde Guerre mondiale, Bora Bora dévoile une complexité bien loin des cartes postales. Ce grand reportage explore les strates cachées d&apos;un lagon.</description>
-</item>
-  <item>
-  <title>L&apos;archipel volcanique de l&apos;Équateur</title>
-  <link>https://lechat45.github.io/Acolyte/?a=galapagos</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=galapagos</guid>
-  <pubDate>Wed, 02 Dec 2026 09:40:40 GMT</pubDate>
-  <description>Au large de l&apos;Équateur, les Galápagos offrent un laboratoire vivant à ciel ouvert. Entre géologie active et faune intrépide, ce reportage explore l&apos;intimité de ces îles volcaniques.</description>
-</item>
-  <item>
-  <title>Florence, la cité de la laine et du grès</title>
-  <link>https://lechat45.github.io/Acolyte/?a=florence</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=florence</guid>
-  <pubDate>Wed, 02 Dec 2026 07:40:41 GMT</pubDate>
-  <description>Loin des décors de carton-pâte, Florence se révèle à ceux qui arpentent ses dalles de grès et écoutent le murmure de ses fontaines cachées. Reportage au cœur d&apos;une cité façonnée par le commerce de la laine et le génie des bâtisseurs.</description>
 </item>
   </channel>
 </rss>
