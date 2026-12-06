@@ -9,6 +9,22 @@
        par ailleurs vérifié octet par octet. -->
   <url>
     <loc>https://lechat45.github.io/Acolyte/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=wadi-rum</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=socotra</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=pamukkale</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=mesa-verde</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -234,21 +250,5 @@
   <url>
     <loc>https://lechat45.github.io/Acolyte/?a=statue-de-la-liberte</loc>
     <lastmod>2026-08-06</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=palais-de-westminster</loc>
-    <lastmod>2026-08-06</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=tour-eiffel</loc>
-    <lastmod>2026-08-06</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=copenhague</loc>
-    <lastmod>2026-08-04</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=buenos-aires</loc>
-    <lastmod>2026-08-04</lastmod>
   </url>
 </urlset>

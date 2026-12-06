@@ -7,7 +7,35 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:16:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:28:19 GMT</lastBuildDate>
+  <item>
+  <title>Les Sables du Wadi Rum</title>
+  <link>https://lechat45.github.io/Acolyte/?a=wadi-rum</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=wadi-rum</guid>
+  <pubDate>Sun, 06 Dec 2026 04:40:56 GMT</pubDate>
+  <description>Entre falaises de grès rouge et canyons secrets, le Wadi Rum dévoile une géologie ancienne façonnée par les éléments. Un voyage au cœur d&apos;un territoire où l&apos;histoire humaine se lit directement sur les parois rocheuses.</description>
+</item>
+  <item>
+  <title>Socotra et les botanistes du Gondwana</title>
+  <link>https://lechat45.github.io/Acolyte/?a=socotra</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=socotra</guid>
+  <pubDate>Sun, 06 Dec 2026 02:40:58 GMT</pubDate>
+  <description>Archipel isolé au carrefour de la mer d&apos;Oman et du golfe d&apos;Aden, Socotra abrite une biodiversité végétale endémique issue d&apos;un isolement géologique de millions d&apos;années. Entre plateaux calcaires et dunes blanches, le voyageur découvre un territoire façonné par les vents de mousson.</description>
+</item>
+  <item>
+  <title>La forteresse de coton du plateau anatolien</title>
+  <link>https://lechat45.github.io/Acolyte/?a=pamukkale</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=pamukkale</guid>
+  <pubDate>Sun, 06 Dec 2026 01:40:56 GMT</pubDate>
+  <description>Des cascades pétrifiées surgissent de la plaine aride de Denizli. Ce reportage explore la géologie bouillonnante et l&apos;histoire millénaire de ce site d&apos;Anatolie, entre ruines romaines et secrets d&apos;accès.</description>
+</item>
+  <item>
+  <title>Les cités suspendues de Mesa Verde</title>
+  <link>https://lechat45.github.io/Acolyte/?a=mesa-verde</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=mesa-verde</guid>
+  <pubDate>Sat, 05 Dec 2026 23:40:58 GMT</pubDate>
+  <description>Perchées dans le grès rouge du sud-ouest américain, les cités troglodytes de Mesa Verde révèlent le génie bâtisseur des anciens peuples Pueblo. Un voyage géologique et historique au cœur de l&apos;une des merveilles architecturales d&apos;Amérique du Nord.</description>
+</item>
   <item>
   <title>La plaine aux quatre mille sanctuaires</title>
   <link>https://lechat45.github.io/Acolyte/?a=bagan</link>
@@ -259,34 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=hanoi</guid>
   <pubDate>Wed, 02 Dec 2026 20:40:44 GMT</pubDate>
   <description>Exploration au long cours de Hanoï, entre ses origines fluviales, le labyrinthe de ses corporations et la mémoire de ses lacs millénaires.</description>
-</item>
-  <item>
-  <title>L&apos;archipel aux volcans de l&apos;océan Indien et à l&apos;ylang</title>
-  <link>https://lechat45.github.io/Acolyte/?a=comores</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=comores</guid>
-  <pubDate>Wed, 02 Dec 2026 18:40:43 GMT</pubDate>
-  <description>Explorez les reliefs escarpés et l&apos;histoire maritime des Comores à travers un reportage immersif qui dévoile la géologie bouillonnante et les secrets cachés de l&apos;océan Indien.</description>
-</item>
-  <item>
-  <title>Chefchaouen, forteresse andalouse dans les monts Rif</title>
-  <link>https://lechat45.github.io/Acolyte/?a=chefchaouen</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=chefchaouen</guid>
-  <pubDate>Wed, 02 Dec 2026 17:40:43 GMT</pubDate>
-  <description>Exploration de Chefchaouen, cité suspendue accrochée aux crêtes du Rif. Entre histoire de reconquête, géologie karstique et nuances de bleu, le reportage détaille la réalité de cette ville d&apos;altitude.</description>
-</item>
-  <item>
-  <title>Les Veines d&apos;Eau Douce du Bassin Amazonien</title>
-  <link>https://lechat45.github.io/Acolyte/?a=amazonie</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=amazonie</guid>
-  <pubDate>Wed, 02 Dec 2026 16:40:44 GMT</pubDate>
-  <description>Voyage au cœur d&apos;un territoire démesuré où le fleuve Amazone charrie le cinquième de l&apos;eau douce mondiale. Entre sédiments andins et canopée millénaire, ce grand reportage explore la complexité d&apos;un écosystème façonné par le temps.</description>
-</item>
-  <item>
-  <title>Les caldeiras de Yellowstone</title>
-  <link>https://lechat45.github.io/Acolyte/?a=yellowstone</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=yellowstone</guid>
-  <pubDate>Wed, 02 Dec 2026 14:40:43 GMT</pubDate>
-  <description>Exploration au long cours de Yellowstone, entre immensités volcaniques, histoires de trappeurs et secrets géologiques méconnus.</description>
 </item>
   </channel>
 </rss>
