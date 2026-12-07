@@ -7,7 +7,49 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:24:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:07:48 GMT</lastBuildDate>
+  <item>
+  <title>L&apos;ombre de la pyramide</title>
+  <link>https://lechat45.github.io/Acolyte/?a=zermatt</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=zermatt</guid>
+  <pubDate>Mon, 07 Dec 2026 09:41:03 GMT</pubDate>
+  <description>Entre roche arrachée au continent africain et silence des moteurs électriques, le reportage explore Zermatt hors des sentiers battus, entre géologie et histoire valaisanne.</description>
+</item>
+  <item>
+  <title>Bordeaux entre pierre calcaire et marée basse</title>
+  <link>https://lechat45.github.io/Acolyte/?a=bordeaux</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=bordeaux</guid>
+  <pubDate>Mon, 07 Dec 2026 08:41:03 GMT</pubDate>
+  <description>Remontons les boucles de la Garonne pour saisir comment un comptoir antique est devenu la capitale mondiale du vin. Entre quais redessinés et sédiments fluviaux, la ville se lit dans sa pierre.</description>
+</item>
+  <item>
+  <title>Les tours de calcaire de Guilin</title>
+  <link>https://lechat45.github.io/Acolyte/?a=guilin</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=guilin</guid>
+  <pubDate>Mon, 07 Dec 2026 06:41:03 GMT</pubDate>
+  <description>Exploration au long cours des pics karstiques de Guilin, où l&apos;histoire impériale rencontre une géologie façonnée par l&apos;eau depuis des millions d&apos;années.</description>
+</item>
+  <item>
+  <title>La citadelle des Chevaliers sur le plateau de Sceberras</title>
+  <link>https://lechat45.github.io/Acolyte/?a=valletta</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=valletta</guid>
+  <pubDate>Mon, 07 Dec 2026 04:41:02 GMT</pubDate>
+  <description>Entre bastions monumentaux et ruelles escarpées, La Valette dévoile l&apos;histoire d&apos;une cité militaire conçue pour résister à tous les sièges.</description>
+</item>
+  <item>
+  <title>La pierre et la tufa</title>
+  <link>https://lechat45.github.io/Acolyte/?a=matera</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=matera</guid>
+  <pubDate>Mon, 07 Dec 2026 03:41:03 GMT</pubDate>
+  <description>Exploration au long cours des Sassi de Matera, cette cité troglodyte de Basilicate creusée dans la roche calcaire. Du scandale sanitaire des années 1950 à sa renaissance culturelle, voyage au pays de la verticalité minérale.</description>
+</item>
+  <item>
+  <title>Kythira, l&apos;île entre Crète et Péloponnèse</title>
+  <link>https://lechat45.github.io/Acolyte/?a=kythira</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=kythira</guid>
+  <pubDate>Mon, 07 Dec 2026 01:41:03 GMT</pubDate>
+  <description>Reportage au long cours sur Cythère, île secrète de la mer Ionienne. Entre géologie tourmentée et vestiges vénitiens, découvrez un territoire loin des foules égéennes.</description>
+</item>
   <item>
   <title>Les Sables du Wadi Rum</title>
   <link>https://lechat45.github.io/Acolyte/?a=wadi-rum</link>
@@ -245,48 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=le-cap</guid>
   <pubDate>Thu, 03 Dec 2026 04:40:44 GMT</pubDate>
   <description>Du grès quartzeux de la Table Mountain aux ruelles colorées de Bo-Kaap, Le Cap condense quatre siècles d&apos;histoire coloniale, de résistances et de brassages océaniques. Un grand reportage entre vents marins et fractures urbaines.</description>
-</item>
-  <item>
-  <title>Sydney sous la croûte du grès</title>
-  <link>https://lechat45.github.io/Acolyte/?a=sydney</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=sydney</guid>
-  <pubDate>Thu, 03 Dec 2026 02:40:44 GMT</pubDate>
-  <description>Explorez les strates géologiques et les méandres historiques de Sydney, loin des cartes postales. Ce grand reportage décrypte les failles d&apos;une métropole construite sur la roche et l&apos;eau.</description>
-</item>
-  <item>
-  <title>L&apos;île de Manhattan sous les pavés de schiste</title>
-  <link>https://lechat45.github.io/Acolyte/?a=new-york</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=new-york</guid>
-  <pubDate>Thu, 03 Dec 2026 01:40:43 GMT</pubDate>
-  <description>Des fondations de micaschiste aux quais oubliés de l&apos;East River, New York se lit à travers ses strates de roche et de bitume. Voyage au cœur d&apos;une ville minérale qui refuse de s&apos;effondrer.</description>
-</item>
-  <item>
-  <title>Les sept collines et le limon du Tibre</title>
-  <link>https://lechat45.github.io/Acolyte/?a=rome</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=rome</guid>
-  <pubDate>Thu, 03 Dec 2026 00:40:47 GMT</pubDate>
-  <description>Exploration au long cours de Rome, entre strates archéologiques invisibles, tuf volcanique et ruelles populaires où le passé affleure à chaque coin de rue.</description>
-</item>
-  <item>
-  <title>Le Caire sous les strates du temps</title>
-  <link>https://lechat45.github.io/Acolyte/?a=le-caire</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=le-caire</guid>
-  <pubDate>Wed, 02 Dec 2026 23:40:42 GMT</pubDate>
-  <description>Exploration au long cours du Caire, de ses fondations fatimides aux ruelles de la Cité des morts, guidée par la géographie et le pouls quotidien d&apos;une mégapole insubmersible.</description>
-</item>
-  <item>
-  <title>La Ville aux Sept Collines de Granite</title>
-  <link>https://lechat45.github.io/Acolyte/?a=rio-de-janeiro</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=rio-de-janeiro</guid>
-  <pubDate>Wed, 02 Dec 2026 21:40:46 GMT</pubDate>
-  <description>Exploration au long cours de Rio de Janeiro, depuis les dômes de gneiss jusqu&apos;aux ruelles pavées de Santa Teresa, loin des cartes postales figées.</description>
-</item>
-  <item>
-  <title>Hanoï, la ville bâtie sur l&apos;eau et les digues</title>
-  <link>https://lechat45.github.io/Acolyte/?a=hanoi</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=hanoi</guid>
-  <pubDate>Wed, 02 Dec 2026 20:40:44 GMT</pubDate>
-  <description>Exploration au long cours de Hanoï, entre ses origines fluviales, le labyrinthe de ses corporations et la mémoire de ses lacs millénaires.</description>
 </item>
   </channel>
 </rss>
