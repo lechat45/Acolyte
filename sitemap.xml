@@ -9,6 +9,18 @@
        par ailleurs vérifié octet par octet. -->
   <url>
     <loc>https://lechat45.github.io/Acolyte/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=arequipa</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=santorin</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://lechat45.github.io/Acolyte/?a=krakow</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
@@ -238,17 +250,5 @@
   <url>
     <loc>https://lechat45.github.io/Acolyte/?a=patagonie</loc>
     <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=serengeti</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=reykjavik</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://lechat45.github.io/Acolyte/?a=basilique-saint-marc</loc>
-    <lastmod>2026-08-06</lastmod>
   </url>
 </urlset>
