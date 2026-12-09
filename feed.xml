@@ -7,7 +7,28 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:41:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:41:27 GMT</lastBuildDate>
+  <item>
+  <title>Ouarzazate, des pistes caravanières au complexe solaire de Noor</title>
+  <link>https://lechat45.github.io/Acolyte/?a=ouarzazate</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=ouarzazate</guid>
+  <pubDate>Tue, 08 Dec 2026 23:41:16 GMT</pubDate>
+  <description>Exploration au long cours d&apos;une ville marocaine qui juxtapose l&apos;histoire séculaire des routes caravanières, la mémoire pelliculaire des studios de cinéma et la transition énergétique contemporaine.</description>
+</item>
+  <item>
+  <title>La péninsule aux trente-deux pagodes suspendue sur le Mékong</title>
+  <link>https://lechat45.github.io/Acolyte/?a=luang-prabang</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=luang-prabang</guid>
+  <pubDate>Tue, 08 Dec 2026 22:41:13 GMT</pubDate>
+  <description>Ancienne capitale royale du Laos, Luang Prabang déploie son architecture coloniale et ses toits vernissés sur une presqu&apos;île fluviale. Entre le Mékong et la Nam Khan, la ville vibre au rythme des offrandes matinales et de la pierre latérite.</description>
+</item>
+  <item>
+  <title>La Valette sur son promontoire de pierre</title>
+  <link>https://lechat45.github.io/Acolyte/?a=la-valette</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=la-valette</guid>
+  <pubDate>Tue, 08 Dec 2026 07:41:10 GMT</pubDate>
+  <description>Exploration au long cours de la plus petite capitale de l&apos;Union européenne, entre bastions de calcaire blond et venettes escarpées sculptées pour la guerre.</description>
+</item>
   <item>
   <title>La Ville Blanche sous la garde des volcans</title>
   <link>https://lechat45.github.io/Acolyte/?a=arequipa</link>
@@ -266,27 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=paris</guid>
   <pubDate>Thu, 03 Dec 2026 15:40:58 GMT</pubDate>
   <description>Explorez les strates cachées de la capitale, de ses rivières enfouies sous l&apos;asphalte aux secrets géologiques de sa pierre calcaire, loin des cartes postales convenues.</description>
-</item>
-  <item>
-  <title>Les colosses de calcaire sur le plateau de Gizeh</title>
-  <link>https://lechat45.github.io/Acolyte/?a=pyramides-de-gizeh</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=pyramides-de-gizeh</guid>
-  <pubDate>Thu, 03 Dec 2026 12:40:49 GMT</pubDate>
-  <description>Entre poussière du désert et expansion urbaine du Caire, les pyramides de Gizeh dominent la vallée du Nil. Ce reportage explore la matérialité, l&apos;histoire et la géographie de ce site funéraire pharaonique.</description>
-</item>
-  <item>
-  <title>Kyushu, caldeiras et sources chaudes</title>
-  <link>https://lechat45.github.io/Acolyte/?a=kyushu</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=kyushu</guid>
-  <pubDate>Thu, 03 Dec 2026 11:40:57 GMT</pubDate>
-  <description>Des fumerolles d&apos;Aso aux brumes de Yakushima, Kyushu rugit sous la croûte terrestre. Une terre volcanique où l&apos;histoire du Japon s&apos;écrit dans la roche et l&apos;eau bouillante.</description>
-</item>
-  <item>
-  <title>La roche et le marbre de l&apos;Acropole</title>
-  <link>https://lechat45.github.io/Acolyte/?a=acropole</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=acropole</guid>
-  <pubDate>Thu, 03 Dec 2026 08:40:46 GMT</pubDate>
-  <description>Entre géologie abrupte et calculs architecturaux millénaires, le rocher sacré d&apos;Athènes révèle ses secrets de chantier, loin des foules.</description>
 </item>
   </channel>
 </rss>
