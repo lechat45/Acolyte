@@ -7,7 +7,28 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:41:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:01:16 GMT</lastBuildDate>
+  <item>
+  <title>Les cathédrales de calcaire du golfe du Tonkin</title>
+  <link>https://lechat45.github.io/Acolyte/?a=halong</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=halong</guid>
+  <pubDate>Wed, 09 Dec 2026 13:41:14 GMT</pubDate>
+  <description>Explorez les secrets géologiques et historiques de la baie d&apos;Halong, loin des sentiers battus, entre légendes de dragons et écosystèmes marins fragiles.</description>
+</item>
+  <item>
+  <title>Melbourne, la grille au fil de l&apos;eau</title>
+  <link>https://lechat45.github.io/Acolyte/?a=melbourne</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=melbourne</guid>
+  <pubDate>Wed, 09 Dec 2026 11:41:22 GMT</pubDate>
+  <description>Explorez les strates historiques et géographiques de Melbourne, des berges du Yarra aux méandres de ses laneways cachées, guidé par une exigence de réalisme et de terrain.</description>
+</item>
+  <item>
+  <title>Le Labyrinthe de Corail de la Mer de Corail</title>
+  <link>https://lechat45.github.io/Acolyte/?a=grand-barrier-reef</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=grand-barrier-reef</guid>
+  <pubDate>Wed, 09 Dec 2026 05:41:18 GMT</pubDate>
+  <description>Explorez les méandres de la Grande Barrière de corail à travers son histoire géologique, ses secrets historiques et les conseils de ses gardiens. Un voyage au fil de l&apos;eau loin des sentiers battus.</description>
+</item>
   <item>
   <title>Ouarzazate, des pistes caravanières au complexe solaire de Noor</title>
   <link>https://lechat45.github.io/Acolyte/?a=ouarzazate</link>
@@ -266,27 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=montreal</guid>
   <pubDate>Thu, 03 Dec 2026 20:40:49 GMT</pubDate>
   <description>Des quais de béton du Vieux-Port aux ruelles pavées du Plateau, Montréal se lit comme un palimpseste de calcaire gris et de fers forgés. Entre les strates géologiques du mont Royal et le labyrinthe de la ville sous terre, le grand reportage plonge dans les contradictions d&apos;une métropole insulaire.</description>
-</item>
-  <item>
-  <title>Amsterdam sous le niveau de la mer</title>
-  <link>https://lechat45.github.io/Acolyte/?a=amsterdam</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=amsterdam</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:03 GMT</pubDate>
-  <description>Explorez les méandres de la capitale néerlandaise, entre géographie de polders, histoire marchande et secrets bien gardés le long des canaux.</description>
-</item>
-  <item>
-  <title>Barcelone entre collines de schiste et quadrillage de l&apos;Eixample</title>
-  <link>https://lechat45.github.io/Acolyte/?a=barcelone</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=barcelone</guid>
-  <pubDate>Thu, 03 Dec 2026 17:40:50 GMT</pubDate>
-  <description>De la Barcino romaine aux superblocs contemporains, Barcelone se lit dans la pierre de Montjuïc et l&apos;asphalte de l&apos;Eixample. Une exploration géologique et humaine loin des clichés touristiques.</description>
-</item>
-  <item>
-  <title>Les Souterrains de la Bièvre et la Ville Palimpseste</title>
-  <link>https://lechat45.github.io/Acolyte/?a=paris</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=paris</guid>
-  <pubDate>Thu, 03 Dec 2026 15:40:58 GMT</pubDate>
-  <description>Explorez les strates cachées de la capitale, de ses rivières enfouies sous l&apos;asphalte aux secrets géologiques de sa pierre calcaire, loin des cartes postales convenues.</description>
 </item>
   </channel>
 </rss>
