@@ -7,7 +7,56 @@
     <atom:link href="https://lechat45.github.io/Acolyte/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Merveilles du monde, grandes villes et lieux qui valent le détour.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:48:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:17:37 GMT</lastBuildDate>
+  <item>
+  <title>La machine de marbre et d&apos;eau sous le ciel de l&apos;Île-de-France</title>
+  <link>https://lechat45.github.io/Acolyte/?a=versailles</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=versailles</guid>
+  <pubDate>Tue, 15 Dec 2026 21:46:16 GMT</pubDate>
+  <description>Du pavillon de chasse de Louis XIII au palais monumental de Louis XIV, Versailles reste une énigme géographique et politique. Entre prouesses hydrauliques et marécages asséchés, le domaine continue de raconter la démesure d&apos;un règne.</description>
+</item>
+  <item>
+  <title>La Jérusalem noire du Lasta</title>
+  <link>https://lechat45.github.io/Acolyte/?a=lalibela</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=lalibela</guid>
+  <pubDate>Tue, 15 Dec 2026 18:46:14 GMT</pubDate>
+  <description>Reportage au cœur des sanctuaires monolithiques de Lalibela, creusés dans le tuf basaltique au XIIe siècle sous l&apos;impulsion de la dynastie Zagwé.</description>
+</item>
+  <item>
+  <title>Le Rocher et ses parures de béton</title>
+  <link>https://lechat45.github.io/Acolyte/?a=monte-carlo</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=monte-carlo</guid>
+  <pubDate>Tue, 15 Dec 2026 04:46:06 GMT</pubDate>
+  <description>Une exploration minutieuse de Monte Carlo, entre falaises calcaires, audaces urbanistiques et géopolitique de l&apos;exiguïté. L&apos;histoire secrète d&apos;un territoire qui gagne chaque année un peu plus de terrain sur la Méditerranée.</description>
+</item>
+  <item>
+  <title>Le silence des géants de grès</title>
+  <link>https://lechat45.github.io/Acolyte/?a=alula</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=alula</guid>
+  <pubDate>Tue, 15 Dec 2026 03:46:11 GMT</pubDate>
+  <description>Exploration au long cours dans la vallée d&apos;Alula, entre necropoles antiques sculptées dans le grès et immensités minérales du nord-ouest saoudien.</description>
+</item>
+  <item>
+  <title>San Francisco, la presqu&apos;île de la faille et du béton</title>
+  <link>https://lechat45.github.io/Acolyte/?a=san-francisco</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=san-francisco</guid>
+  <pubDate>Tue, 15 Dec 2026 01:46:06 GMT</pubDate>
+  <description>Entre brumes salées et collines abruptes, San Francisco se dresse sur l&apos;une des failles géologiques les plus instables du globe. Du port historique de l&apos;Embarcadero aux ruelles pentues de Telegraph Hill, le reportage d&apos;Acolyte explore la charpente intime d&apos;une ville façonnée par le feu et le vent.</description>
+</item>
+  <item>
+  <title>Les cathédrales de calcaire du golfe du Tonkin</title>
+  <link>https://lechat45.github.io/Acolyte/?a=baie-de-ha-long</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=baie-de-ha-long</guid>
+  <pubDate>Tue, 15 Dec 2026 00:46:13 GMT</pubDate>
+  <description>Exploration au long cours de la baie de Ha Long, entre géologie calcaire millénaire, légendes de dragons protecteurs et secrets de navigation loin des sentiers battus.</description>
+</item>
+  <item>
+  <title>Les briques bleues de Samarkand</title>
+  <link>https://lechat45.github.io/Acolyte/?a=samarkand</link>
+  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=samarkand</guid>
+  <pubDate>Mon, 14 Dec 2026 23:46:05 GMT</pubDate>
+  <description>Exploration au long cours de l&apos;une des plus anciennes cités d&apos;Asie centrale, où l&apos;histoire timouride se lit à travers les briques cuites et les coupoles turquoises.</description>
+</item>
   <item>
   <title>La respiration monumentale de l&apos;Atlantique</title>
   <link>https://lechat45.github.io/Acolyte/?a=baie-de-fundy</link>
@@ -238,55 +287,6 @@
   <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=zion</guid>
   <pubDate>Sat, 12 Dec 2026 11:45:47 GMT</pubDate>
   <description>Exploration au long cours du parc national de Zion, entre archives géologiques du Mésozoïque et traces laissées par les pionniers mormons dans le grès Navajo.</description>
-</item>
-  <item>
-  <title>Les serpents de pierre du nord de la Chine</title>
-  <link>https://lechat45.github.io/Acolyte/?a=great-wall</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=great-wall</guid>
-  <pubDate>Sat, 12 Dec 2026 06:45:47 GMT</pubDate>
-  <description>Du Shanhaiguan au désert de Gobi, le plus grand ouvrage militaire de la planète dresse ses briques. Récit d&apos;une traversée au milieu des tours de guet et des souvenirs de soldats oubliés.</description>
-</item>
-  <item>
-  <title>Buda et Pest entre eau et calcaire</title>
-  <link>https://lechat45.github.io/Acolyte/?a=budapest</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=budapest</guid>
-  <pubDate>Sat, 12 Dec 2026 05:45:46 GMT</pubDate>
-  <description>De la crête de Buda aux boulevards de Pest, la capitale hongroise réunit deux rives séparées par le Danube. Le reportage explore l&apos;âme minérale et fluviale de la ville entre bains ottomans et vestiges calcaires.</description>
-</item>
-  <item>
-  <title>Queenstown, entre lac et glaces</title>
-  <link>https://lechat45.github.io/Acolyte/?a=queenstown</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=queenstown</guid>
-  <pubDate>Sat, 12 Dec 2026 03:45:49 GMT</pubDate>
-  <description>Entre les parois abruptes des Remarkables et les eaux sombres du lac Wakatipu, Queenstown s&apos;est réinventée. De camp de chercheurs d&apos;or à capitale mondiale de l&apos;extrême, la ville impose sa géographie glaciaire aux confins de l&apos;Otago.</description>
-</item>
-  <item>
-  <title>Palawan, le labyrinthe calcaire de l&apos;archipel philippin</title>
-  <link>https://lechat45.github.io/Acolyte/?a=palawan</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=palawan</guid>
-  <pubDate>Sat, 12 Dec 2026 00:45:47 GMT</pubDate>
-  <description>Exploration au long cours de Palawan, province insulaire où la géologie du calcaire marin sculpte des cathédrales immergées et abrite des écosystèmes parmi les plus anciens d&apos;Asie du Sud-Est.</description>
-</item>
-  <item>
-  <title>Rapa Nui, l&apos;isolement du Pacifique</title>
-  <link>https://lechat45.github.io/Acolyte/?a=easter-island</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=easter-island</guid>
-  <pubDate>Fri, 11 Dec 2026 22:45:48 GMT</pubDate>
-  <description>Entre falaises volcaniques et plaines herbeuses, le voyageur découvre l&apos;histoire des colons polynésiens et de leurs statues monumentales dressées face au large.</description>
-</item>
-  <item>
-  <title>Les Portes de la Cité Royale d&apos;Angkor Thom</title>
-  <link>https://lechat45.github.io/Acolyte/?a=angkor-thom</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=angkor-thom</guid>
-  <pubDate>Fri, 11 Dec 2026 21:45:46 GMT</pubDate>
-  <description>Entre jungle tropicale et grès ciselé, découvrez l&apos;histoire de la plus vaste cité du XIIe siècle. Cet article décrypte la structure monumentale d&apos;Angkor Thom, loin des sentiers battus.</description>
-</item>
-  <item>
-  <title>Rarotonga, l&apos;anneau basaltique du Pacifique sud</title>
-  <link>https://lechat45.github.io/Acolyte/?a=rarotonga</link>
-  <guid isPermaLink="true">https://lechat45.github.io/Acolyte/?a=rarotonga</guid>
-  <pubDate>Fri, 11 Dec 2026 20:45:44 GMT</pubDate>
-  <description>Explorez Rarotonga, l&apos;île principale des Cook, où géologie volcanique et traditions maories sculptent un paysage d&apos;exception loin du tourisme de masse.</description>
 </item>
   </channel>
 </rss>
